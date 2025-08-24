@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="app_bg">#E53935</color>
+    <color name="btn_tint">#FFEA00</color>
+    <color name="btn_text">#581929</color>
+    <color name="white">#FFFFFF</color>
+</resources>
